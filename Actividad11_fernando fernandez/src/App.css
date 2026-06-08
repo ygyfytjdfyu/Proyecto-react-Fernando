@@ -1,0 +1,108 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+
+body {
+  font-family: 'Nunito', sans-serif;
+  background-color: #f4f6fb;
+}
+
+/* Pantalla de carga */
+.pantalla-carga {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #f4f6fb;
+}
+
+/* Contenedor principal */
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Encabezado con gradiente oscuro */
+.encabezado {
+  background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.3);
+}
+
+.icono-header {
+  width: 52px;
+  height: 52px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.texto-url {
+  color: rgba(255, 255, 255, 0.5);
+  font-size: 0.82rem;
+}
+
+/* Cabecera de la tarjeta */
+.tarjeta-header {
+  background-color: #f8f9fa;
+  border-bottom: 2px solid #dee2e6;
+}
+
+/* Encabezado oscuro de la tabla */
+.tabla-header th {
+  background-color: #1a1a2e !important;
+  color: #ffffff !important;
+  font-weight: 700;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  border-color: #333 !important;
+  padding: 14px 16px;
+  white-space: nowrap;
+}
+
+/* Filas de la tabla */
+.table tbody tr:hover {
+  background-color: #eef2ff !important;
+}
+
+.table tbody td {
+  padding: 12px 16px;
+  vertical-align: middle;
+  font-size: 0.9rem;
+  border-color: #e9ecef;
+}
+
+/* Links de email */
+.link-email {
+  color: #0d6efd;
+  text-decoration: none;
+  font-size: 0.88rem;
+}
+
+.link-email:hover {
+  text-decoration: underline;
+}
+
+/* Input de búsqueda */
+.form-control:focus {
+  border-color: #0f3460;
+  box-shadow: 0 0 0 0.2rem rgba(15, 52, 96, 0.2);
+}
+
+/* Pie de página */
+.pie-pagina {
+  background-color: #1a1a2e;
+  color: #adb5bd;
+  margin-top: auto;
+  font-size: 0.85rem;
+}
+
+.pie-pagina a {
+  color: #6ea8fe;
+  text-decoration: none;
+}
+
+.pie-pagina a:hover {
+  text-decoration: underline;
+}
